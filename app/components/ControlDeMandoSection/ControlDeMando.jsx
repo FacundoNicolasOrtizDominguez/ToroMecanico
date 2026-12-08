@@ -112,11 +112,11 @@ export default function ControlDeMando() {
             >
               <div
                 className={`absolute w-[6vw] h-[6vw] items-center justify-center lg:w-[3vw] lg:h-[3vw] transition-colors duration-300 rounded-full animate-pulse-scale ${
-                  selected?.index === index ? "bg-rojoprincipal" : "bg-white"
+                  selected?.index === index ? "bg-rojoprincipal" : "bg-[#fff]"
                 }`}
               ></div>
               <button
-                className={`flex items-center justify-center bg-white rounded-full w-[6vw] h-[6vw] lg:w-[3vw] lg:h-[3vw] z-10 transform transition-all duration-300 border border-white ${
+                className={`flex items-center justify-center bg-[#fff] rounded-full w-[6vw] h-[6vw] lg:w-[3vw] lg:h-[3vw] z-10 transform transition-all duration-300 border border-white ${
                   selected?.index === index ? "rotate-45" : ""
                 }`}
                 onClick={(event) => ButtonHandler(index, event)}

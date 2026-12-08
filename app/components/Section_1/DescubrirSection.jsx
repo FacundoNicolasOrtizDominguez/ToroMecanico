@@ -5,7 +5,7 @@ import "./module.css";
 export default function DescubrirSection() {
   const ImageBull = "https://res.cloudinary.com/darvfxd1u/image/upload/v1743191819/pudgcqqhsxsgqnckgy7w.jpg"
   return (
-    <section id="1-Section" className="py-5 md:pt-20">
+    <section id="1-Section" className="py-5 md:pt-20 scroll-mt-16">
       <div className="flex flex-col font-roboto">
         <div className="sec2 flex justify-center text-center text-sm px-3 md:px-0 md:text-base">
           <h1>

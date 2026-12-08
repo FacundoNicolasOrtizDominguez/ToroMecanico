@@ -1,22 +1,17 @@
 import "./globals.css";
 import Script from "next/script";
+import PausarAnimaciones from "./components/Rendimiento/PausarAnimaciones";
 
 export const metadata = {
+  metadataBase: new URL("https://www.juegosinflables.com.ar"),
   title: "Juegos Inflables",
   description: "Fábrica de juegos inflables y mecánicos.",
   openGraph: {
     title: "Juegos Inflables",
     description: "Fábrica de juegos inflables y mecánicos.",
-    url: "https://texasbull.vercel.app/",
+    url: "https://www.juegosinflables.com.ar/",
     siteName: "Juegos inflables",
-    image: [
-      {
-        url: "https://texasbull.vercel.app/favicon.ico",
-        width: 1200,
-        height: 630,
-        alt: "Juegos Inflables"
-      }
-    ]
+    images: [{ url: "/catalogo/compartir/toro-reloj-1.jpg", width: 1200, height: 630, alt: "Juegos Inflables" }]
   }
 };
 
@@ -52,6 +47,7 @@ export default function RootLayout({ children }) {
         </noscript>
       </head>
       <body>
+        <PausarAnimaciones />
         {children}
       </body>
     </html>

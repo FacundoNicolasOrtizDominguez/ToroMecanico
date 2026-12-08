@@ -1,0 +1,1488 @@
+[
+ {
+  "id": "toro-reloj",
+  "categoria": "mecanicos",
+  "nombre": "Toro + Reloj (2 en 1)",
+  "descripcion": "El más completo y rentable: toro mecánico y reloj devastador en un solo paquete.",
+  "caracteristicas": [
+   {
+    "label": "Funciones",
+    "valor": "Toro mecánico y reloj"
+   },
+   {
+    "label": "Jugadores reloj",
+    "valor": "Hasta 8"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/toro-reloj-3.jpg",
+   "/catalogo/toro-reloj-5.jpg",
+   "/catalogo/toro-reloj-2.jpg",
+   "/catalogo/toro-reloj-1.jpg",
+   "/catalogo/toro-reloj-4.jpg",
+   "/catalogo/toro-reloj-6.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Amarillo y negro, piso verde",
+    "colores": [
+     "#facc15",
+     "#111111",
+     "#16a34a"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "nombre": "Naranja y negro, piso verde",
+    "colores": [
+     "#f97316",
+     "#111111",
+     "#16a34a"
+    ],
+    "fotos": [
+     4
+    ]
+   },
+   {
+    "nombre": "Rojo y negro, piso azul",
+    "colores": [
+     "#dc2626",
+     "#111111",
+     "#1d4ed8"
+    ],
+    "fotos": [
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 70%",
+   "50% 66%",
+   "50% 50%",
+   "50% 73%",
+   "50% 50%"
+  ]
+ },
+ {
+  "id": "toro-tradicional",
+  "categoria": "mecanicos",
+  "nombre": "Toro mecánico tradicional",
+  "descripcion": "Único toro en Argentina apto para niños y adultos; también lo usan escuelas de rodeo.",
+  "caracteristicas": [
+   {
+    "label": "Inflable",
+    "valor": "Corral 4,50 × 4,50 m"
+   },
+   {
+    "label": "Carga máxima",
+    "valor": "200 kg"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/toro-tradicional-3.jpg",
+   "/catalogo/toro-tradicional-4.jpg",
+   "/catalogo/toro-tradicional-1.jpg",
+   "/catalogo/toro-tradicional-2.jpg",
+   "/catalogo/toro-tradicional-5.jpg",
+   "/catalogo/toro-tradicional-6.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Verde, amarillo y negro",
+    "colores": [
+     "#16a34a",
+     "#facc15",
+     "#111111"
+    ],
+    "fotos": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "nombre": "Rojo, amarillo y azul",
+    "colores": [
+     "#dc2626",
+     "#facc15",
+     "#1d4ed8"
+    ],
+    "fotos": [
+     3
+    ]
+   },
+   {
+    "nombre": "Fucsia, azul y gris",
+    "colores": [
+     "#ec4899",
+     "#1d4ed8",
+     "#9ca3af"
+    ],
+    "fotos": [
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 50%",
+   "50% 49%",
+   "50% 44%",
+   "50% 50%",
+   "50% 50%"
+  ]
+ },
+ {
+  "id": "reloj-devastador",
+  "categoria": "mecanicos",
+  "nombre": "Reloj derribador",
+  "descripcion": "Modelo Reloj Devastador: el juego del momento y el más elegido por los chicos.",
+  "caracteristicas": [
+   {
+    "label": "Inflable",
+    "valor": "5 m de diámetro"
+   },
+   {
+    "label": "Jugadores",
+    "valor": "8 a la vez"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/reloj-devastador-1.jpg",
+   "/catalogo/reloj-devastador-3.jpg",
+   "/catalogo/reloj-devastador-2.jpg",
+   "/catalogo/reloj-devastador-5.jpg",
+   "/catalogo/reloj-devastador-4.jpg",
+   "/catalogo/reloj-devastador-6.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Amarillo y negro, piso verde",
+    "colores": [
+     "#facc15",
+     "#111111",
+     "#16a34a"
+    ],
+    "fotos": [
+     0,
+     1
+    ]
+   },
+   {
+    "nombre": "Rojo y negro, piso azul",
+    "colores": [
+     "#dc2626",
+     "#111111",
+     "#1d4ed8"
+    ],
+    "fotos": [
+     2,
+     3
+    ]
+   },
+   {
+    "nombre": "Naranja y negro, piso verde",
+    "colores": [
+     "#f97316",
+     "#111111",
+     "#16a34a"
+    ],
+    "fotos": [
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 73%",
+   "50% 70%"
+  ]
+ },
+ {
+  "id": "castillo-3x3",
+  "categoria": "inflables",
+  "nombre": "Castillo 3 × 3 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "3 × 3 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/castillo-3x3-2.jpg",
+   "/catalogo/castillo-3x3-5.jpg",
+   "/catalogo/castillo-3x3-1.jpg",
+   "/catalogo/castillo-3x3-3.jpg",
+   "/catalogo/castillo-3x3-4.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Multicolor",
+    "colores": [
+     "#dc2626",
+     "#16a34a",
+     "#facc15",
+     "#1d4ed8"
+    ],
+    "fotos": [
+     0,
+     1
+    ]
+   },
+   {
+    "nombre": "Blanco y violeta",
+    "colores": [
+     "#f8fafc",
+     "#7c3aed"
+    ],
+    "fotos": [
+     2
+    ]
+   },
+   {
+    "nombre": "Blanco",
+    "colores": [
+     "#f8fafc"
+    ],
+    "fotos": [
+     3
+    ]
+   },
+   {
+    "nombre": "Violeta y rojo",
+    "colores": [
+     "#7c3aed",
+     "#dc2626",
+     "#16a34a"
+    ],
+    "fotos": [
+     4
+    ]
+   }
+  ],
+  "focos": [
+   "50% 46%",
+   "50% 63%",
+   "50% 100%",
+   "50% 0%",
+   "50% 50%"
+  ]
+ },
+ {
+  "id": "castillo-3x4",
+  "categoria": "inflables",
+  "nombre": "Castillo 3 × 4 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "3 × 4 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/castillo-3x4-1.jpg",
+   "/catalogo/castillo-3x4-2.jpg",
+   "/catalogo/castillo-3x4-3.jpg",
+   "/catalogo/castillo-3x4-4.jpg",
+   "/catalogo/castillo-3x4-5.jpg",
+   "/catalogo/castillo-3x4-6.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Naranja",
+    "colores": [
+     "#f97316"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "nombre": "Blanco",
+    "colores": [
+     "#f8fafc"
+    ],
+    "fotos": [
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 60%",
+   "50% 50%",
+   "50% 50%",
+   "50% 21%",
+   "100% 50%"
+  ]
+ },
+ {
+  "id": "castillo-tobogan-4x3",
+  "categoria": "inflables",
+  "nombre": "Castillo tobogán 4 × 3 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "4 m largo × 3 m ancho"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/castillo-tobogan-4x3-1.jpg",
+   "/catalogo/castillo-tobogan-4x3-2.jpg",
+   "/catalogo/castillo-tobogan-4x3-3.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Violeta, rojo y amarillo",
+    "colores": [
+     "#7c3aed",
+     "#dc2626",
+     "#facc15",
+     "#1d4ed8"
+    ],
+    "fotos": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "focos": [
+   "50% 38%",
+   "57% 50%",
+   "43% 50%"
+  ]
+ },
+ {
+  "id": "castillo-tobogan-5x3",
+  "categoria": "inflables",
+  "nombre": "Castillo tobogán 5 × 3 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "5 m largo × 3 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "4 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/castillo-tobogan-5x3-1.jpg",
+   "/catalogo/castillo-tobogan-5x3-2.jpg",
+   "/catalogo/castillo-tobogan-5x3-4.jpg",
+   "/catalogo/castillo-tobogan-5x3-5.jpg",
+   "/catalogo/castillo-tobogan-5x3-6.jpg",
+   "/catalogo/castillo-tobogan-5x3-3.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Multicolor",
+    "colores": [
+     "#dc2626",
+     "#facc15",
+     "#16a34a",
+     "#7c3aed"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "nombre": "Temático celeste y rojo",
+    "colores": [
+     "#38bdf8",
+     "#dc2626",
+     "#facc15",
+     "#f8fafc"
+    ],
+    "fotos": [
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 100%",
+   "50% 56%",
+   "50% 44%",
+   "50% 54%",
+   "50% 47%",
+   "50% 100%"
+  ]
+ },
+ {
+  "id": "castillo-tobogan-6x3",
+  "categoria": "inflables",
+  "nombre": "Castillo tobogán 6 × 3 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 3 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "4 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/castillo-tobogan-6x3-1.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Cocodrilo verde y rosa",
+    "colores": [
+     "#16a34a",
+     "#ec4899",
+     "#7c3aed",
+     "#facc15"
+    ],
+    "fotos": [
+     0
+    ]
+   }
+  ],
+  "focos": [
+   "50% 100%"
+  ]
+ },
+ {
+  "id": "carrera-6x3",
+  "categoria": "inflables",
+  "nombre": "Carrera de obstáculos 6 × 3 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 3 m ancho"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/carrera-6x3-2.jpg",
+   "/catalogo/carrera-6x3-3.jpg",
+   "/catalogo/carrera-6x3-4.jpg",
+   "/catalogo/carrera-6x3-5.jpg",
+   "/catalogo/carrera-6x3-6.jpg",
+   "/catalogo/carrera-6x3-1.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Azul, rojo y amarillo",
+    "colores": [
+     "#1d4ed8",
+     "#dc2626",
+     "#facc15"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 63%",
+   "50% 56%",
+   "50% 65%",
+   "50% 50%",
+   "50% 50%",
+   "50% 51%"
+  ]
+ },
+ {
+  "id": "carrera-7x3",
+  "categoria": "inflables",
+  "nombre": "Carrera de obstáculos 7 × 3 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "7 m largo × 3 m ancho"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/carrera-7x3-1.jpg",
+   "/catalogo/carrera-7x3-2.jpg",
+   "/catalogo/carrera-7x3-3.jpg",
+   "/catalogo/carrera-7x3-4.jpg",
+   "/catalogo/carrera-7x3-5.jpg",
+   "/catalogo/carrera-7x3-6.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Naranja, negro y verde",
+    "colores": [
+     "#f97316",
+     "#111111",
+     "#16a34a"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "53% 50%",
+   "50% 50%",
+   "50% 81%",
+   "50% 73%",
+   "50% 50%",
+   "50% 50%"
+  ]
+ },
+ {
+  "id": "carrera-9x3",
+  "categoria": "inflables",
+  "nombre": "Carrera de obstáculos 9 × 3 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "9 m largo × 3 m ancho"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/carrera-9x3-2.jpg",
+   "/catalogo/carrera-9x3-3.jpg",
+   "/catalogo/carrera-9x3-4.jpg",
+   "/catalogo/carrera-9x3-5.jpg",
+   "/catalogo/carrera-9x3-6.jpg",
+   "/catalogo/carrera-9x3-1.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Rojo, amarillo y verde",
+    "colores": [
+     "#dc2626",
+     "#facc15",
+     "#16a34a"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 97%",
+   "50% 53%",
+   "50% 84%",
+   "50% 74%",
+   "50% 40%",
+   "50% 57%"
+  ]
+ },
+ {
+  "id": "carrera-10x6",
+  "categoria": "inflables",
+  "nombre": "Carrera de obstáculos gigante 10 × 6 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "10 m largo × 6 m ancho"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/carrera-10x6-1.jpg",
+   "/catalogo/carrera-10x6-2.jpg",
+   "/catalogo/carrera-10x6-3.jpg",
+   "/catalogo/carrera-10x6-4.jpg",
+   "/catalogo/carrera-10x6-5.jpg",
+   "/catalogo/carrera-10x6-6.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Rojo y azul",
+    "colores": [
+     "#dc2626",
+     "#1d4ed8",
+     "#facc15"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%"
+  ]
+ },
+ {
+  "id": "tobogan-5m",
+  "categoria": "inflables",
+  "nombre": "Tobogán 5 m de alto",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 4 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "5 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-5m-1.jpg",
+   "/catalogo/tobogan-5m-2.jpg",
+   "/catalogo/tobogan-5m-3.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Rojo, negro y verde",
+    "colores": [
+     "#dc2626",
+     "#111111",
+     "#16a34a"
+    ],
+    "fotos": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "focos": [
+   "50% 100%",
+   "50% 93%",
+   "50% 100%"
+  ]
+ },
+ {
+  "id": "tobogan-premium",
+  "categoria": "inflables",
+  "nombre": "Tobogán premium",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 3,50 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "5 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-premium-3.jpg",
+   "/catalogo/tobogan-premium-4.jpg",
+   "/catalogo/tobogan-premium-5.jpg",
+   "/catalogo/tobogan-premium-6.jpg",
+   "/catalogo/tobogan-premium-1.jpg",
+   "/catalogo/tobogan-premium-2.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Rojo, amarillo y verde",
+    "colores": [
+     "#dc2626",
+     "#facc15",
+     "#16a34a"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 13%",
+   "50% 49%",
+   "50% 49%",
+   "53% 50%",
+   "50% 53%",
+   "50% 59%"
+  ]
+ },
+ {
+  "id": "tobogan-premium-doble",
+  "categoria": "inflables",
+  "nombre": "Tobogán premium doble caída",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 3,50 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "5 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-premium-doble-1.jpg",
+   "/catalogo/tobogan-premium-doble-2.jpg",
+   "/catalogo/tobogan-premium-doble-3.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Violeta, amarillo y rojo",
+    "colores": [
+     "#7c3aed",
+     "#facc15",
+     "#dc2626"
+    ],
+    "fotos": [
+     0,
+     1
+    ]
+   },
+   {
+    "nombre": "Celeste y blanco",
+    "colores": [
+     "#38bdf8",
+     "#f8fafc"
+    ],
+    "fotos": [
+     2
+    ]
+   }
+  ],
+  "focos": [
+   "50% 66%",
+   "50% 46%",
+   "50% 43%"
+  ]
+ },
+ {
+  "id": "tobogan-caida-simple",
+  "categoria": "inflables",
+  "nombre": "Tobogán caída simple",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 3,50 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "4,50 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-caida-simple-1.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Multicolor",
+    "colores": [
+     "#dc2626",
+     "#facc15",
+     "#1d4ed8",
+     "#7c3aed"
+    ],
+    "fotos": [
+     0
+    ]
+   }
+  ],
+  "focos": [
+   "50% 100%"
+  ]
+ },
+ {
+  "id": "tobogan-doble-6m",
+  "categoria": "inflables",
+  "nombre": "Tobogán doble caída premium 6 m",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 4 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "6 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-doble-6m-3.jpg",
+   "/catalogo/tobogan-doble-6m-1.jpg",
+   "/catalogo/tobogan-doble-6m-2.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Negro y amarillo",
+    "colores": [
+     "#111111",
+     "#facc15"
+    ],
+    "fotos": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "focos": [
+   "50% 46%",
+   "50% 43%",
+   "50% 32%"
+  ]
+ },
+ {
+  "id": "tobogan-argentina",
+  "categoria": "inflables",
+  "nombre": "Tobogán Argentina doble caída",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 4 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "5 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-argentina-1.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Celeste y blanco",
+    "colores": [
+     "#38bdf8",
+     "#f8fafc"
+    ],
+    "fotos": [
+     0
+    ]
+   }
+  ],
+  "focos": [
+   "50% 23%"
+  ]
+ },
+ {
+  "id": "tobogan-campeones",
+  "categoria": "inflables",
+  "nombre": "Tobogán Campeones",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "8 m largo × 4 m ancho"
+   },
+   {
+    "label": "Alto",
+    "valor": "5 m"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-campeones-3.jpg",
+   "/catalogo/tobogan-campeones-1.jpg",
+   "/catalogo/tobogan-campeones-2.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Celeste, blanco y negro",
+    "colores": [
+     "#38bdf8",
+     "#f8fafc",
+     "#111111"
+    ],
+    "fotos": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "focos": [
+   "14% 50%",
+   "50% 100%",
+   "50% 72%"
+  ]
+ },
+ {
+  "id": "tobogan-doble-pileta",
+  "categoria": "inflables",
+  "nombre": "Tobogán doble con pileta",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-doble-pileta-3.jpg",
+   "/catalogo/tobogan-doble-pileta-4.jpg",
+   "/catalogo/tobogan-doble-pileta-5.jpg",
+   "/catalogo/tobogan-doble-pileta-6.jpg",
+   "/catalogo/tobogan-doble-pileta-1.jpg",
+   "/catalogo/tobogan-doble-pileta-2.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Negro, verde y amarillo",
+    "colores": [
+     "#111111",
+     "#16a34a",
+     "#facc15",
+     "#9ca3af"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "15% 50%",
+   "99% 50%",
+   "39% 50%",
+   "50% 17%",
+   "50% 39%",
+   "50% 41%"
+  ]
+ },
+ {
+  "id": "deslizador-acuatico",
+  "categoria": "inflables",
+  "nombre": "Deslizador acuático 6 × 3 m",
+  "descripcion": "Deslizador inflable para días de calor.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "6 m largo × 3 m ancho"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/deslizador-acuatico-4.jpg",
+   "/catalogo/deslizador-acuatico-3.jpg",
+   "/catalogo/deslizador-acuatico-2.jpg",
+   "/catalogo/deslizador-acuatico-1.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Amarillo, azul y rojo",
+    "colores": [
+     "#facc15",
+     "#1d4ed8",
+     "#dc2626",
+     "#16a34a"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "focos": [
+   "50% 46%",
+   "50% 75%",
+   "50% 54%",
+   "50% 47%"
+  ]
+ },
+ {
+  "id": "tobogan-acuatico",
+  "categoria": "inflables",
+  "nombre": "Tobogán acuático",
+  "descripcion": "Lona Zonda 900 con doble costura reforzada y refuerzos internos. Incluye la turbina.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/tobogan-acuatico-3.jpg",
+   "/catalogo/tobogan-acuatico-4.jpg",
+   "/catalogo/tobogan-acuatico-1.jpg",
+   "/catalogo/tobogan-acuatico-2.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Rojo, azul y amarillo",
+    "colores": [
+     "#dc2626",
+     "#1d4ed8",
+     "#facc15"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "focos": [
+   "50% 57%",
+   "50% 57%",
+   "50% 52%",
+   "50% 61%"
+  ]
+ },
+ {
+  "id": "cancha-futbol",
+  "categoria": "inflables",
+  "nombre": "Cancha de fútbol inflable 8 × 4 m",
+  "descripcion": "Cancha con piso inflable.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "8 m largo × 4 m ancho"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/cancha-futbol-1.jpg",
+   "/catalogo/cancha-futbol-2.jpg",
+   "/catalogo/cancha-futbol-3.jpg",
+   "/catalogo/cancha-futbol-4.jpg",
+   "/catalogo/cancha-futbol-5.jpg",
+   "/catalogo/cancha-futbol-6.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Verde, azul y turquesa",
+    "colores": [
+     "#16a34a",
+     "#1d4ed8",
+     "#14b8a6"
+    ],
+    "fotos": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "nombre": "Negro, rojo y amarillo",
+    "colores": [
+     "#111111",
+     "#dc2626",
+     "#facc15"
+    ],
+    "fotos": [
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "100% 50%",
+   "0% 50%",
+   "0% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%"
+  ]
+ },
+ {
+  "id": "manga-futbol",
+  "categoria": "inflables",
+  "nombre": "Manga de fútbol",
+  "descripcion": "Manga inflable de salida para equipos.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/manga-futbol-3.jpg",
+   "/catalogo/manga-futbol-1.jpg",
+   "/catalogo/manga-futbol-2.jpg",
+   "/catalogo/manga-futbol-4.jpg",
+   "/catalogo/manga-futbol-6.jpg",
+   "/catalogo/manga-futbol-5.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Azul y blanco",
+    "colores": [
+     "#1d4ed8",
+     "#f8fafc"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "nombre": "Blanco",
+    "colores": [
+     "#f8fafc"
+    ],
+    "fotos": [
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 53%",
+   "50% 51%",
+   "50% 50%",
+   "50% 0%",
+   "50% 30%"
+  ]
+ },
+ {
+  "id": "pista-karting",
+  "categoria": "inflables",
+  "nombre": "Pista de karting inflable",
+  "descripcion": "Pista inflable para karting.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/pista-karting-1.jpg",
+   "/catalogo/pista-karting-3.jpg",
+   "/catalogo/pista-karting-5.jpg",
+   "/catalogo/pista-karting-6.jpg",
+   "/catalogo/pista-karting-2.jpg",
+   "/catalogo/pista-karting-4.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Rojo y azul, arcos amarillo y negro",
+    "colores": [
+     "#dc2626",
+     "#1d4ed8",
+     "#facc15",
+     "#111111"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "nombre": "Verde, rojo y amarillo",
+    "colores": [
+     "#16a34a",
+     "#dc2626",
+     "#facc15"
+    ],
+    "fotos": [
+     4,
+     5
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%"
+  ]
+ },
+ {
+  "id": "cazador-topos",
+  "categoria": "inflables",
+  "nombre": "Cazador de topos",
+  "descripcion": "Juego inflable interactivo.",
+  "caracteristicas": [
+   {
+    "label": "Medidas",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Peso",
+    "valor": "Consultar"
+   },
+   {
+    "label": "Garantía",
+    "valor": "1 año"
+   }
+  ],
+  "fotos": [
+   "/catalogo/cazador-topos-1.jpg",
+   "/catalogo/cazador-topos-2.jpg",
+   "/catalogo/cazador-topos-3.jpg",
+   "/catalogo/cazador-topos-4.jpg"
+  ],
+  "variantes": [
+   {
+    "nombre": "Turquesa",
+    "colores": [
+     "#14b8a6",
+     "#9ca3af"
+    ],
+    "fotos": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "focos": [
+   "50% 50%",
+   "50% 50%",
+   "50% 50%",
+   "50% 50%"
+  ]
+ }
+]

@@ -41,3 +41,23 @@ body {
     0 1px 2px rgba(0, 0, 0, 0.2), 0 2px 3px rgba(0, 0, 0, 0.15),
     0 4px 5px rgba(0, 0, 0, 0.1), 0 6px 6px rgba(0, 0, 0, 0.05);
 }
+
+/* Tema oscuro automático: sigue la configuración del celu o la compu */
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  body { background-color: #0d0d10; color: #ececf0; }
+  .bg-white { background-color: #141418; }
+  .bg-white\/95, .bg-white\/90 { background-color: rgba(20, 20, 24, 0.94); }
+  .bg-white\/80, .bg-white\/70 { background-color: rgba(20, 20, 24, 0.8); }
+  .bg-slate-50, .bg-slate-100 { background-color: #1c1c22; }
+  .text-black { color: #f2f2f5; }
+  .text-slate-700, .text-slate-600 { color: #c8c8d0; }
+  .text-slate-500 { color: #a3a3ad; }
+  .border-slate-200, .border-slate-300, .border-gray-300 { border-color: rgba(255, 255, 255, 0.12); }
+  /* tarjetas del catálogo: borde y fondo más marcados para que se distingan del fondo */
+  .cat-tarjeta { background-color: #1b1b21; border-color: rgba(255, 255, 255, 0.28); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.04), 0 10px 30px rgba(0, 0, 0, 0.6); }
+  .shadow-slate-400 { --tw-shadow-color: rgba(0, 0, 0, 0.6); }
+}
+
+/* imágenes, logos y videos de toda la página: no se pueden arrastrar ni guardar con mantener apretado */
+img, svg, video, picture, canvas { -webkit-user-drag: none; user-drag: none; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }

@@ -1,0 +1,254 @@
+/* Misma animación de aparición que el inicio (desenfoque + deslizamiento), pero por opacidad
+   y transform para no mover el diseño. */
+/* Aparece al bajar: sube un poco y se aclara. Termina apenas entra en pantalla
+   (antes venía de costado y difuminado: en el celu ensanchaba la página y quedaba borroso a mitad de camino). */
+.cat-revelar {
+  animation: cat-revelar ease-out both;
+  animation-timeline: view(block);
+  animation-range: entry 0% entry 35%;
+}
+@keyframes cat-revelar {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: none; }
+}
+/* nada puede ensanchar la página hacia el costado */
+html, body { overflow-x: clip; }
+
+/* Entrada del banner apenas abre el catálogo */
+.cat-entrada { animation: cat-entrada 0.9s cubic-bezier(.2,.7,.2,1) both; }
+.cat-entrada-2 { animation: cat-entrada 0.9s 0.15s cubic-bezier(.2,.7,.2,1) both; }
+.cat-entrada-3 { animation: cat-entrada 0.9s 0.3s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes cat-entrada {
+  from { opacity: 0; filter: blur(20px); transform: translateY(30px); }
+  to   { opacity: 1; filter: blur(0);    transform: none; }
+}
+
+/* Etiqueta de la promo que late como los puntos del producto */
+.cat-latido { animation: cat-latido 1.8s infinite ease-in-out; }
+@keyframes cat-latido {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(213, 20, 53, 0.6); }
+  50%      { box-shadow: 0 0 0 10px rgba(213, 20, 53, 0); }
+}
+
+/* Tarjeta: crece y toma sombra como las del sitio */
+.cat-tarjeta {
+  transition: transform 0.5s, box-shadow 0.5s;
+}
+.cat-tarjeta:hover {
+  transform: scale(1);
+  box-shadow: 5px 20px 30px rgba(0, 0, 0, 0.2);
+}
+.cat-tarjeta:hover .cat-bloque { transform: translate(0, 0); }
+.cat-bloque { transition: transform 0.5s; transform: translate(10px, 10px); }
+
+/* Botón con borde rojo y bloque traslúcido que se desliza (igual que "Contactanos") */
+.cat-boton { position: relative; display: inline-block; }
+.cat-boton .cat-boton-sombra {
+  position: absolute; inset: 0; background: rgba(213, 20, 53); opacity: 0.2;
+  transform: translate(8px, 8px); transition: transform 0.5s; z-index: 0;
+}
+.cat-boton:hover .cat-boton-sombra { transform: translate(0, 0); }
+.cat-boton .cat-boton-texto { position: relative; z-index: 1; }
+
+/* Selector de color */
+.cat-color { transition: transform 0.3s, box-shadow 0.3s; }
+.cat-color:hover { transform: scale(1.15); }
+.cat-color.elegido { box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(213, 20, 53); }
+
+/* Línea animada debajo de las categorías (como el menú) */
+.cat-chip { position: relative; }
+.cat-chip::after {
+  content: ""; position: absolute; bottom: -4px; left: 50%; width: 30px; height: 2px;
+  background: rgba(213, 20, 53); transform: translateX(-50%); transition: all 0.5s ease;
+}
+.cat-chip:hover::after { width: 90%; }
+
+/* Pulso del botón flotante de WhatsApp (en el inicio lo trae otra sección) */
+@keyframes pulse-scale-die {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.5; }
+  100% { transform: scale(1); opacity: 1; }
+}
+.animate-pulse-scale-die { animation: pulse-scale-die 2.5s infinite ease-in-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-revelar, .cat-entrada, .cat-entrada-2, .cat-entrada-3, .cat-latido { animation: none; }
+}
+
+/* Visor de fotos en grande: entra y sale con fundido y zoom */
+.cat-visor { animation: cat-fundido-entra 0.25s ease-out both; }
+.cat-visor .cat-visor-caja { animation: cat-zoom-entra 0.3s cubic-bezier(.2,.8,.3,1.2) both; }
+.cat-visor.cerrando { animation: cat-fundido-sale 0.25s ease-in both; }
+.cat-visor.cerrando .cat-visor-caja { animation: cat-zoom-sale 0.25s ease-in both; }
+.cat-visor-foto { animation: cat-foto-entra 0.4s ease-out both; }
+@keyframes cat-fundido-entra { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cat-fundido-sale { from { opacity: 1; } to { opacity: 0; } }
+@keyframes cat-zoom-entra { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: scale(1); } }
+@keyframes cat-zoom-sale { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(0.85); } }
+@keyframes cat-foto-entra { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
+
+/* Cambio de color: las fotos y el nombre entran de nuevo */
+.cat-cambio-color { animation: cat-color-entra 0.5s ease-out both; }
+.cat-nombre-color { animation: cat-nombre-entra 0.4s ease-out both; }
+@keyframes cat-color-entra { from { opacity: 0; transform: scale(1.04); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes cat-nombre-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.cat-color.elegido { animation: cat-latido-color 0.4s ease-out; }
+@keyframes cat-latido-color { 50% { transform: scale(1.25); } }
+@media (prefers-reduced-motion: reduce) {
+  .cat-visor, .cat-visor .cat-visor-caja, .cat-visor-foto, .cat-cambio-color, .cat-nombre-color, .cat-color.elegido { animation: none !important; }
+}
+
+/* ===== Banner de la promo: fondo animado ===== */
+.promo-luz { position: absolute; border-radius: 9999px; filter: blur(80px); opacity: 0.55; }
+.promo-luz-1 { width: 45vw; height: 45vw; background: rgba(213,20,53,0.9); top: -15vw; left: -10vw; animation: promo-flota-1 14s ease-in-out infinite alternate; }
+.promo-luz-2 { width: 35vw; height: 35vw; background: rgba(185,35,38,0.8); bottom: -15vw; right: -5vw; animation: promo-flota-2 18s ease-in-out infinite alternate; }
+.promo-luz-3 { width: 25vw; height: 25vw; background: rgba(255,90,60,0.45); top: 30%; left: 40%; animation: promo-flota-3 11s ease-in-out infinite alternate; }
+@keyframes promo-flota-1 { to { transform: translate(25vw, 12vw) scale(1.2); } }
+@keyframes promo-flota-2 { to { transform: translate(-30vw, -8vw) scale(0.85); } }
+@keyframes promo-flota-3 { to { transform: translate(-20vw, 10vw) scale(1.3); } }
+.promo-franjas { position: absolute; inset: -50%; opacity: 0.07;
+  background: repeating-linear-gradient(-45deg, #fff 0 2px, transparent 2px 46px);
+  animation: promo-franjas 20s linear infinite; }
+@keyframes promo-franjas { to { transform: translate(65px, 65px); } }
+.promo-grilla { position: absolute; inset: 0; opacity: 0.12;
+  background-image: linear-gradient(rgba(255,255,255,.4) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.4) 1px, transparent 1px);
+  background-size: 60px 60px;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%);
+          mask-image: radial-gradient(ellipse at center, #000 20%, transparent 75%); }
+.promo-chispa { position: absolute; bottom: -10px; border-radius: 9999px; background: #ff6b6b;
+  box-shadow: 0 0 8px 2px rgba(213,20,53,0.9); animation: promo-sube linear infinite; opacity: 0; }
+@keyframes promo-sube { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: .8; } 100% { transform: translateY(-110vh); opacity: 0; } }
+
+/* Detalles del contenido */
+.promo-punto { animation: promo-titila 1.2s ease-in-out infinite; }
+@keyframes promo-titila { 50% { opacity: .2; } }
+.promo-mas { animation: promo-gira 3s ease-in-out infinite; }
+@keyframes promo-gira { 0%, 70% { transform: rotate(0) scale(1); } 85% { transform: rotate(180deg) scale(1.4); } 100% { transform: rotate(360deg) scale(1); } }
+.promo-brillo { background: linear-gradient(100deg, #fff 40%, #ff8a8a 50%, #fff 60%); background-size: 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; animation: promo-reflejo 4s linear infinite; }
+@keyframes promo-reflejo { from { background-position: 150% 0; } to { background-position: -100% 0; } }
+.promo-linea { background: linear-gradient(90deg, rgba(185,35,38,1), rgba(255,120,120,1), rgba(185,35,38,1)); background-size: 200% 100%; animation: promo-reflejo 3s linear infinite; }
+.promo-punto-lista { animation: promo-entra-lado 0.6s ease-out both; }
+@keyframes promo-entra-lado { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: none; } }
+.promo-foto::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.35) 50%, transparent 65%);
+  transform: translateX(-120%); animation: promo-destello 5s ease-in-out 1.5s infinite; }
+@keyframes promo-destello { 0% { transform: translateX(-120%); } 30%, 100% { transform: translateX(120%); } }
+.promo-sello { animation: promo-rebote 2.4s ease-in-out infinite; }
+@keyframes promo-rebote { 50% { transform: translateY(-8px) rotate(-6deg); } }
+.promo-sello-borde { border: 3px dashed rgba(255,255,255,.85); animation: promo-giro 10s linear infinite; }
+@keyframes promo-giro { to { transform: rotate(360deg); } }
+.promo-boton { box-shadow: 0 0 0 0 rgba(213,20,53,.7); animation: promo-onda 2s ease-out infinite; }
+@keyframes promo-onda { 0% { box-shadow: 0 0 0 0 rgba(213,20,53,.7); } 100% { box-shadow: 0 0 0 18px rgba(213,20,53,0); } }
+.promo-bajar { display: inline-block; animation: promo-salto 1.8s ease-in-out infinite; }
+@keyframes promo-salto { 50% { transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) {
+  .promo *, .promo *::after { animation: none !important; }
+}
+
+/* Movimiento lento de la foto activa del banner */
+.promo-kenburns { animation: promo-kenburns 6s ease-out both; }
+@keyframes promo-kenburns { from { transform: scale(1); } to { transform: scale(1.06); } }
+
+/* Collage de fotos que se mueve detrás del banner */
+.promo-collage { top: -30%; left: 35%; transform: rotate(-12deg); opacity: 0.22; }
+.promo-columna { animation: promo-columna-sube linear infinite; }
+.promo-columna-baja { animation-name: promo-columna-baja; margin-top: -120px; }
+@keyframes promo-columna-sube { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes promo-columna-baja { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+.promo-velo { background: linear-gradient(90deg, #000 25%, rgba(0,0,0,.55) 55%, rgba(0,0,0,.25)); }
+/* Segunda ventana: entra girando y se balancea despacito */
+.promo-ventana { animation: promo-ventana-entra 0.9s cubic-bezier(.2,.8,.3,1.2) 0.6s both, promo-balanceo 6s ease-in-out 1.5s infinite; }
+@keyframes promo-ventana-entra { from { opacity: 0; transform: translateY(40px) rotate(12deg) scale(.8); } to { opacity: 1; transform: rotate(4deg); } }
+@keyframes promo-balanceo { 0%, 100% { transform: rotate(4deg); } 50% { transform: rotate(1deg) translateY(-6px); } }
+
+/* Menú de categorías */
+.cat-menu { box-shadow: 0 10px 30px rgba(0,0,0,.15); transition: transform .4s ease, box-shadow .4s ease; }
+.cat-menu:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(213,20,53,.35); }
+.cat-menu-borde { border: 2px solid transparent; transition: border-color .4s; }
+.cat-menu:hover .cat-menu-borde { border-color: rgba(213,20,53,1); }
+.cat-menu-flecha { transition: transform .3s; }
+.cat-menu:hover .cat-menu-flecha { transform: translateX(6px); }
+
+/* Sello de garantía en la página del producto: entra girando y después se mece */
+.cat-sello-garantia { animation: cat-sello-entra 0.8s cubic-bezier(.2,.8,.3,1.3) 0.3s both, cat-sello-mece 5s ease-in-out 1.2s infinite; }
+@keyframes cat-sello-entra { from { opacity: 0; transform: scale(.3) rotate(-90deg); } to { opacity: 1; transform: rotate(6deg); } }
+@keyframes cat-sello-mece { 0%, 100% { transform: rotate(6deg); } 50% { transform: rotate(0deg) scale(1.04); } }
+@media (prefers-reduced-motion: reduce) { .cat-sello-garantia { animation: none; transform: rotate(6deg); } }
+
+/* Botón volver y salida animada de la página */
+.cat-volver .cat-volver-flecha { transition: transform .3s ease; }
+.cat-volver:hover .cat-volver-flecha { transform: translateX(-4px); }
+.cat-saliendo { animation: cat-salida .35s ease-in both; }
+@keyframes cat-salida { to { opacity: 0; transform: translateX(60px); } }
+
+/* Botón de WhatsApp de la página del producto: la sombra baja derecho, así el botón se ve centrado */
+.cat-boton-centrado .cat-boton-sombra { transform: translate(0, 7px); }
+
+/* En compu la tarjeta arranca un poco chica y crece al pasar el mouse. En el celu queda a tamaño justo,
+   con los mismos márgenes que el resto, y las sombras de los botones bajan derecho (nada corrido a un costado). */
+@media (hover: hover) and (min-width: 768px) {
+  .cat-tarjeta { transform: scale(0.97); }
+}
+@media (max-width: 767px) {
+  .cat-boton .cat-boton-sombra { transform: translate(0, 6px); }
+}
+
+/* Abrir un producto: la página entra desde la derecha (lo opuesto a volver, que se va hacia la derecha) */
+.cat-entra-producto { animation: cat-entra-derecha .4s ease-out backwards; } /* backwards: al terminar no deja transform, así el botón fijo de abajo se queda en la pantalla */
+@keyframes cat-entra-derecha { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: none; } }
+/* Volver al catálogo: entra desde la izquierda */
+.cat-entra-catalogo { animation: cat-entra-izquierda .45s ease-out backwards; }
+@keyframes cat-entra-izquierda { from { opacity: 0; transform: translateX(-60px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .cat-entra-producto, .cat-entra-catalogo, .cat-saliendo { animation: none; } }
+
+/* Mosaico del banner del catálogo (página principal): las fotos entran de a una */
+.banner-mosaico { animation: banner-mosaico-entra .7s ease-out both; }
+@keyframes banner-mosaico-entra { from { opacity: 0; scale: .85; } to { opacity: 1; scale: 1; } }
+
+/* ===== Rendimiento: animaciones que la placa de video mueve sola, sin repintar en cada cuadro ===== */
+/* luces: degradado suave en vez de desenfoque (el filtro blur de 80px es lo más caro en celulares) */
+.promo-luz { filter: none; opacity: 0.7; will-change: transform;
+  background: radial-gradient(circle closest-side, var(--luz) 0%, transparent 100%) !important; }
+.promo-luz-1 { --luz: rgba(213,20,53,0.9); }
+.promo-luz-2 { --luz: rgba(185,35,38,0.8); }
+.promo-luz-3 { --luz: rgba(255,90,60,0.45); }
+.promo-chispa { will-change: transform, opacity; }
+/* latido de los carteles y onda del botón: un halo aparte que crece y se desvanece, en vez de animar la sombra */
+.cat-latido, .promo-boton { animation: none; position: relative; isolation: isolate; }
+.promo-boton { box-shadow: none; }
+.cat-latido::after, .promo-boton::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  border-radius: inherit; background: rgba(213, 20, 53, 0.55); animation: halo 1.8s ease-out infinite; will-change: transform, opacity; }
+.promo-boton::after { animation-duration: 2s; }
+@keyframes halo { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(1.25, 1.6); opacity: 0; } }
+/* entradas sin desenfoque (solo movimiento y transparencia) */
+@keyframes cat-entrada { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+@keyframes cat-color-entra { from { opacity: 0; transform: scale(1.04); } to { opacity: 1; transform: none; } }
+
+/* celulares y tablets: menos cosas moviéndose a la vez */
+@media (max-width: 1023px), (hover: none) {
+  .promo-franjas { animation: none; inset: 0; }
+  .promo-chispa:nth-of-type(2n) { display: none; }
+  /* el reflejo del título repinta el texto en cada cuadro: en celu queda fijo */
+  .promo-brillo, .promo-linea { animation: none; background-position: 50% 0; }
+}
+
+/* fuera de pantalla, el fondo animado se pausa (lo marca PausarAnimaciones) */
+.promo-pausada *, .promo-pausada *::after { animation-play-state: paused !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-latido::after, .promo-boton::after { animation: none; display: none; }
+}
+
+/* botón: en vez de un bloque rojo que se agranda, un contorno fino que se abre y se desvanece */
+.promo-boton::after { background: transparent; border: 2px solid rgba(255, 70, 90, 0.85); inset: 0; animation-name: halo-boton; }
+@keyframes halo-boton { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(1.08, 1.45); opacity: 0; } }
+
+/* modo liviano (celulares lentos, lo activa PausarAnimaciones): quedan las entradas y los toques, se apagan los adornos que se mueven todo el tiempo */
+.modo-liviano .promo-luz, .modo-liviano .promo-franjas, .modo-liviano .promo-mas, .modo-liviano .promo-punto,
+.modo-liviano .promo-sello, .modo-liviano .promo-sello-borde, .modo-liviano .promo-foto::after,
+.modo-liviano .cat-latido::after, .modo-liviano .promo-boton::after, .modo-liviano .promo-bajar,
+.modo-liviano .cat-sello-garantia, .modo-liviano .animate-pulse-scale, .modo-liviano .animate-pulse-scale-die { animation: none !important; }
+.modo-liviano .promo-chispa { display: none; }
+.modo-liviano .promo-ventana { animation: promo-ventana-entra 0.9s cubic-bezier(.2,.8,.3,1.2) 0.6s both !important; }
+.modo-liviano .backdrop-blur, .modo-liviano [class*="backdrop-blur"] { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
